@@ -1,14 +1,19 @@
 import { Greet } from "./components/Greet";
 import { Person } from "./components/Person";
 import { Weasleys } from "./components/Weasleys";
-import { Status } from "./components/Status";
+// import { Status } from "./components/Status";
 import { Heading } from "./components/Heading";
 import { Price } from "./components/Price";
-import { Input } from "./components/Input";
+// import { Input } from "./components/Input";
 import { StyledContainer } from "./components/StyledContainer";
 // import { LoggedIn } from "./components/state/LoggedIn";
 // import { HogwartsStudent } from "./components/state/HogwartsStudent";
-import { Counter } from "./components/reducerExample/Counter";
+// import { Counter } from "./components/reducerExample/Counter";
+import { ThemeContextProvider } from "./components/context/ThemeContextProvider";
+import { Box } from "./components/context/Box";
+
+import { Student } from "./components/context/Student";
+import { StudentContextProvider } from "./components/context/StudentContextProvider";
 
 
 function App() {
@@ -49,21 +54,29 @@ function App() {
   ]
 
   return (
+
     <div className="flex flex-col justify-center items-center">
       <h1 className="text-3xl text-blue-900">React TypeScript Repetition</h1>
       <Greet name="Artur" isLoggedIn={true} />
       <Person name={personName} />
       <Weasleys nameList={weasleys} />
-      <Status status="loading" />
+      {/* <Status status="loading" /> */}
       <Price>
         <Heading>The House Cup goes to Ravenclaw</Heading>
       </Price>
-      <Input value="" handleChange={(event) => console.log(event)} />
+      {/* <Input value="" handleChange={(event) => console.log(event)} /> */}
       <StyledContainer styles={{ border: '1px solid black', marginTop: "20px", borderRadius: '5px' }} clasName="text-2xl px-2 py-1 font-semibild" />
 
       {/* <LoggedIn /> */}
       {/* <HogwartsStudent /> */}
-      <Counter />
+      {/* <Counter /> */}
+      <ThemeContextProvider>
+        <Box />
+      </ThemeContextProvider>
+      <br />
+      <StudentContextProvider>
+        <Student />
+      </StudentContextProvider>
     </div>
 
   )
