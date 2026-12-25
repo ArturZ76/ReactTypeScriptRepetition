@@ -1,19 +1,26 @@
-import { Greet } from "./components/Greet";
+// import { Greet } from "./components/Greet";
 import { Person } from "./components/Person";
-import { Weasleys } from "./components/Weasleys";
+// import { Weasleys } from "./components/Weasleys";
 // import { Status } from "./components/Status";
 import { Heading } from "./components/Heading";
 import { Price } from "./components/Price";
 // import { Input } from "./components/Input";
 import { StyledContainer } from "./components/StyledContainer";
+import { CustomButton } from "./components/html/Button";
 // import { LoggedIn } from "./components/state/LoggedIn";
 // import { HogwartsStudent } from "./components/state/HogwartsStudent";
 // import { Counter } from "./components/reducerExample/Counter";
-import { ThemeContextProvider } from "./components/context/ThemeContextProvider";
-import { Box } from "./components/context/Box";
+// import { ThemeContextProvider } from "./components/context/ThemeContextProvider";
+// import { Box } from "./components/context/Box";
 
-import { Student } from "./components/context/Student";
-import { StudentContextProvider } from "./components/context/StudentContextProvider";
+// import { Student } from "./components/context/Student";
+// import { StudentContextProvider } from "./components/context/StudentContextProvider";
+
+// import { Private } from "./components/auth/Private";
+// import { Profile } from "./components/auth/Profile";
+// import { List } from "./components/generics/List";
+// import { RandomNumber } from "./components/restriction/RandomNumber";
+// import { Toast } from "./components/templateLiterals/Toast";
 
 
 function App() {
@@ -22,44 +29,45 @@ function App() {
     lName: "Granger"
   }
 
-  const weasleys = [
-    {
-      fName: "Ron",
-      lName: "Weasley"
-    },
-    {
-      fName: "Ginny",
-      lName: "Weasley"
-    },
-    {
-      fName: "George",
-      lName: "Weasley"
-    },
-    {
-      fName: "Fred",
-      lName: "Weasley"
-    },
-    {
-      fName: "Percy",
-      lName: "Weasley"
-    },
-    {
-      fName: "Charlie",
-      lName: "Weasley"
-    },
-    {
-      fName: "Bill",
-      lName: "Weasley"
-    }
-  ]
+  // const weasleys = [
+  //   {
+  //     fName: "Ron",
+  //     lName: "Weasley"
+  //   },
+  //   {
+  //     fName: "Ginny",
+  //     lName: "Weasley"
+  //   },
+  //   {
+  //     fName: "George",
+  //     lName: "Weasley"
+  //   },
+  //   {
+  //     fName: "Fred",
+  //     lName: "Weasley"
+  //   },
+  //   {
+  //     fName: "Percy",
+  //     lName: "Weasley"
+  //   },
+  //   {
+  //     fName: "Charlie",
+  //     lName: "Weasley"
+  //   },
+  //   {
+  //     fName: "Bill",
+  //     lName: "Weasley"
+  //   }
+  // ]
 
   return (
 
     <div className="flex flex-col justify-center items-center">
       <h1 className="text-3xl text-blue-900">React TypeScript Repetition</h1>
-      <Greet name="Artur" isLoggedIn={true} />
+      {/* <Private isLoggedIn={true} component={Profile}/> */}
+      {/* <Greet name="Artur" isLoggedIn={true} /> */}
       <Person name={personName} />
-      <Weasleys nameList={weasleys} />
+      {/* <Weasleys nameList={weasleys} /> */}
       {/* <Status status="loading" /> */}
       <Price>
         <Heading>The House Cup goes to Ravenclaw</Heading>
@@ -70,13 +78,25 @@ function App() {
       {/* <LoggedIn /> */}
       {/* <HogwartsStudent /> */}
       {/* <Counter /> */}
-      <ThemeContextProvider>
+      {/* <ThemeContextProvider>
         <Box />
-      </ThemeContextProvider>
+      </ThemeContextProvider> */}
       <br />
-      <StudentContextProvider>
+      {/* <StudentContextProvider>
         <Student />
-      </StudentContextProvider>
+      </StudentContextProvider> */}
+      {/* <List
+        items={weasleys}
+        onClick={(item) => console.log(item.fName)}
+        renderItem={(item) => (
+          <span>{item.fName} {item.lName}</span>
+        )}
+      /> */}
+
+      {/* <RandomNumber value={10} isPositive/>
+      <Toast position="center"/> */}
+
+      <CustomButton variant="primary" onClick={()=> console.log("Primary")}>Primary Button</CustomButton>
     </div>
 
   )
