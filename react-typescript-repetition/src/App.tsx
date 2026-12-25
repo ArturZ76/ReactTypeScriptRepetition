@@ -6,7 +6,7 @@ import { Heading } from "./components/Heading";
 import { Price } from "./components/Price";
 // import { Input } from "./components/Input";
 import { StyledContainer } from "./components/StyledContainer";
-import { CustomButton } from "./components/html/Button";
+// import { CustomButton } from "./components/html/Button";
 // import { LoggedIn } from "./components/state/LoggedIn";
 // import { HogwartsStudent } from "./components/state/HogwartsStudent";
 // import { Counter } from "./components/reducerExample/Counter";
@@ -21,6 +21,7 @@ import { CustomButton } from "./components/html/Button";
 // import { List } from "./components/generics/List";
 // import { RandomNumber } from "./components/restriction/RandomNumber";
 // import { Toast } from "./components/templateLiterals/Toast";
+import Text from "./components/polymorfic/Text";
 
 
 function App() {
@@ -96,7 +97,13 @@ function App() {
       {/* <RandomNumber value={10} isPositive/>
       <Toast position="center"/> */}
 
-      <CustomButton variant="primary" onClick={()=> console.log("Primary")}>Primary Button</CustomButton>
+      {/* <CustomButton variant="primary" onClick={()=> console.log("Primary")}>Primary Button</CustomButton> */}
+
+      <Text as='h1' size='lg'>Heading</Text>
+      <Text as='p' size="md">Paragraph</Text>
+      <Text as='label' htmlFor='id' size="sm" color="primary">label</Text>
+
+
     </div>
 
   )
